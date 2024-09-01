@@ -15,7 +15,7 @@
   "scripts": {
     "test": "cd ../../ && cross-env NODE_ENV=test mocha 'packages/mui-codemod/**/*.test.js'",
     "prebuild": "rimraf build",
-    "build": "node ../../scripts/build.mjs node --out-dir ./build && cpy README.md build && cpy package.json build && cpy codemod.js build",
+    "build": "node init && node ../../scripts/build.mjs node --out-dir ./build && cpy README.md build && cpy package.json build && cpy codemod.js build",
     "release": "pnpm build && pnpm publish"
   },
   "repository": {
@@ -35,7 +35,7 @@
     "@babel/traverse": "^7.25.3",
     "jscodeshift": "^0.16.1",
     "jscodeshift-add-imports": "^1.0.11",
-    "postcss": "^8.4.41",
+    "postcss": "^8.4.42",
     "postcss-cli": "^11.0.0",
     "yargs": "^17.7.2"
   },
